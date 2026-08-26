@@ -1,0 +1,8 @@
+{
+  "name": "orgcanary",
+  "description": "Inert managed-policy canary. Provides one hidden probe skill that prints a version fingerprint. No hooks, no MCP, no side effects.",
+  "version": "5.0.0",
+  "author": {
+    "name": "Celltrion Claude Code Admin"
+  }
+}

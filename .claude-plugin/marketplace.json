@@ -1,0 +1,12 @@
+{
+  "name": "org-mkt",
+  "owner": { "name": "Celltrion Claude Code Admin" },
+  "description": "Organization canary marketplace for verifying managed-settings enforcement.",
+  "plugins": [
+    {
+      "name": "orgcanary",
+      "description": "Inert managed-policy canary. Hidden probe skill, no side effects.",
+      "source": "./plugins/orgcanary"
+    }
+  ]
+}
